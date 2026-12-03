@@ -3,13 +3,14 @@
 
 using namespace geode::prelude;
 
-constexpr std::array<std::pair<const char*, const char*>, 6> kSoggyEmoteInfo {
+constexpr std::array<std::pair<const char*, const char*>, 7> kSoggyEmoteInfo {
     std::make_pair<const char*, const char*>("soggy_original.png"_spr, "soggy"),
     {"soggy_cup.png"_spr, "soggy_cup"},
     {"soggy_dry.png"_spr, "soggy_dry"},
     {"soggy_fear.png"_spr, "soggy_fear"},
     {"soggy_sniff.png"_spr, "soggy_sniff"},
-    {"soggy_what.png"_spr, "soggy_what"}
+    {"soggy_what.png"_spr, "soggy_what"},
+    {"soggy_heart.png"_spr, "soggy_heart"}
 };
 
 $on_game(Loaded) {
