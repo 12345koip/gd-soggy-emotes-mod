@@ -10,7 +10,7 @@ constexpr std::array<std::pair<const char*, const char*>, 7> kSoggyEmoteInfo {
     {"soggy_fear.png"_spr, "soggy_fear"},
     {"soggy_sniff.png"_spr, "soggy_sniff"},
     {"soggy_what.png"_spr, "soggy_what"},
-    {"soggy_heart.png"_spr, "soggy_heart"}
+    {"sog_heart.png"_spr, "soggy_heart"}
 };
 
 $on_game(Loaded) {

@@ -1,6 +1,6 @@
 ## Soggy Emotes!
 
-Makes your emotes soggy by adding 6 pictures of the soggy cat as options.
+Makes your emotes soggy by adding 7 pictures of the soggy cat as options.
 
 New emotes:
 - **:soggy:**
@@ -9,5 +9,6 @@ New emotes:
 - **:soggy_fear:**
 - **:soggy_sniff:**
 - **:soggy_what:**
+- **:soggy_heart:**
 
 **_Please note:_** This mod is **local**. This means that other players won't see your soggy emotes in comments unless they also have this mod installed!
