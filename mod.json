@@ -8,7 +8,7 @@
 	},
 	"id": "kx_.soggy-emotes",
 	"name": "Soggy Emotes",
-	"version": "v1.0.2",
+	"version": "v1.0.3",
 	"developer": "kx_",
 	"description": "Adds various soggy cat emotes :3",
     "resources": {
@@ -16,7 +16,7 @@
     },
 	"dependencies": {
         "geode.node-ids": ">=v1.23.3",
-        "kx_.custom-emotes-api": ">=v1.0.0"
+        "kx_.custom-emotes-api": ">=v1.1.0"
     },
     "tags": ["enhancement", "joke", "offline"],
     "links": {
