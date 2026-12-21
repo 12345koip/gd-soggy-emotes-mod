@@ -1,3 +1,6 @@
+## v1.0.4
+- Review and bump for latest Custom Emotes API version
+
 ## v1.0.3
 - Added emote names next to rendered emotes in mod's about section, since Custom Emotes API now renders them. 
 
